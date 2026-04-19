@@ -37,7 +37,7 @@ Pick the section matching your agent.
 
 ```
 /plugin marketplace add stoating/clojure-reagent-skill
-/plugin install clojure-reagent@clojure-reagent-skill
+/plugin install reagent@clojure-reagent-skill
 ```
 
 Once installed, invoke it with:
@@ -54,7 +54,7 @@ To update later:
 
 ```
 /plugin marketplace add stoating/plugins
-/plugin install clojure-reagent@stoating
+/plugin install reagent@stoating
 ```
 
 ### C) Claude Code (manual copy)
