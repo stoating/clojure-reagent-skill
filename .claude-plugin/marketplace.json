@@ -1,0 +1,17 @@
+{
+  "name": "clojure-reagent-skill",
+  "metadata": {
+    "description": "ClojureScript Reagent skill set for AI coding agents — Hiccup components, ratoms, reactions, rendering roots, React interop, hooks, compiler options, SSR, controlled inputs, and React 19 setup."
+  },
+  "owner": {
+    "name": "stoating"
+  },
+  "plugins": [
+    {
+      "name": "clojure-reagent",
+      "source": "./",
+      "description": "ClojureScript Reagent skill — Hiccup components, ratoms, reactions, rendering roots, React interop, hooks, compiler options, SSR, controlled inputs, and React 19 setup.",
+      "version": "0.1.0"
+    }
+  ]
+}
