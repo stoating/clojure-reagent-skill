@@ -9,9 +9,8 @@
   "plugins": [
     {
       "name": "reagent",
-      "source": "./",
-      "description": "ClojureScript Reagent skill — Hiccup components, ratoms, reactions, rendering roots, React interop, hooks, compiler options, SSR, controlled inputs, and React 19 setup.",
-      "version": "0.1.0"
+      "source": "./plugins/reagent",
+      "description": "ClojureScript Reagent skill — Hiccup components, ratoms, reactions, rendering roots, React interop, hooks, compiler options, SSR, controlled inputs, and React 19 setup."
     }
   ]
 }
